@@ -11,9 +11,13 @@ Este repositório contém a resolução dos primeiros exercícios de Python da d
 - `main.py` → Executa todos os exercícios de uma vez
 
 Exercício 1: criei variáveis (nome, idade, cidade) e imprimi uma frase usando print().
+
 Exercício 2: usei sum(lista) / len(lista) para calcular a média de números.
+
 Exercício 3: somei os gastos de João e Pedro (sum(gastos_joao), sum(gastos_pedro)) e comparei para ver quem gastou mais.
+
 Exercício 4: percorri a lista de palavras e encontrei a maior e a menor palavra usando len().
+
 Exercício 5: ordenei a lista (sorted()) ou usei lógica para pegar o segundo maior valor.
 
 Por que isso é importante:
@@ -21,10 +25,15 @@ Cada exercício aplica conceitos diferentes de Python: variáveis, listas, funç
 
 Criei *main.py* para rodar tudo de uma vez
 No main.py, eu fiz:
+
 import exercicio1
+
 import exercicio2
+
 import exercicio3
+
 import exercicio4
+
 import exercicio5
 
 Ou simplesmente chamei funções de cada arquivo (dependendo de como organiza).
